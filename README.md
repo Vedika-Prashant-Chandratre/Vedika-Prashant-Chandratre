@@ -40,7 +40,7 @@ I enjoy working at the intersection of **AI Engineering, software development, d
 - 👩‍💻 Interested in AI-assisted development, backend engineering and real-world problem solving.
 - 👯 Open to collaborating on AI products, automation, research and innovative projects.
 - 🎤 Women Techmakers Global Ambassador 2026.
-- 🚀 Founder at **Prospire – Empowering Tech, Talk & Talent**.
+- 🚀 Social Work **Prospire – Empowering Tech, Talk & Talent**.
 - 💼 Application Developer & Open Research Intern at FiftyIsNifty.
 - 🏆 Academic Rank 1 | 9.73 SGPA | 2x Hackathon Winner.
 - ⚡ I believe the best way to learn technology is to build something meaningful with it.
