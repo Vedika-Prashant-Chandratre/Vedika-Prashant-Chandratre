@@ -18,9 +18,6 @@
   <a href="https://www.linkedin.com/in/vedika-chandratre-2163aa288/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
-  <a href="https://vedikachandratre.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore-111827?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
   <a href="mailto:chandratrevedika60@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
@@ -219,6 +216,8 @@ Android application project focused on community safety and awareness.
 
 - 🥇 Academic Rank 1 – B.Tech Computer Engineering, 9.73 SGPA.
 - 🥈 Diploma Rank 2 – 93.89%.
+- 🥇 10th Rank 1 – 97%.
+- 🥇 Rank 2 in 150 Institutes of Ryan Group.
 - 🌍 Women Techmakers Global Ambassador 2026.
 - 🏆 2x Hackathon Winner.
 - 🥇 1st Prize – International Paper Presentation Competition.
@@ -286,9 +285,6 @@ Whether it's an AI project, an open-source contribution, a research idea, a tech
   </a>
   <a href="https://github.com/Vedika-Prashant-Chandratre">
     <img src="https://img.shields.io/badge/GitHub-Follow_My_Work-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://vedikachandratre.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Explore_My_Work-6366F1?style=for-the-badge&logo=vercel&logoColor=white"/>
   </a>
   <a href="mailto:chandratrevedika60@gmail.com">
     <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
